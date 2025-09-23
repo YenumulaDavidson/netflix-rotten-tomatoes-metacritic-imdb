@@ -1,2 +1,3 @@
-# netflix-rotten-tomatoes-metacritic-imdb
-Aggregates and compares movie and TV ratings from Netflix, Rotten Tomatoes, Metacritic, and IMDb. Provides a unified dataset and tools for analysis, visualization, and insight into trends across multiple review platforms.
+Leveraged advanced SQL, including window functions for ranking and complex joins for actor analysis, to manipulate the dataset 
+and extract meaningful patterns. This project demonstrates proficiency in database management, complex query optimization, 
+and deriving actionable insights from raw data.
